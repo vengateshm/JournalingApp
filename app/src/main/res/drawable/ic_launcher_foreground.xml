@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Journal Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,24h32c3.3,0 6,2.7 6,6v48c0,3.3 -2.7,6 -6,6h-32c-3.3,0 -6,-2.7 -6,-6v-48c0,-3.3 2.7,-6 6,-6z" />
+    <!-- Leaf Icon on Journal Cover -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M54,34c4.4,0 8,3.6 8,8c0,6 -8,12 -8,12s-8,-6 -8,-12c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Writing Lines -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M44,60h20v2h-20zM44,66h20v2h-20zM44,72h12v2h-12z" />
+</vector>
